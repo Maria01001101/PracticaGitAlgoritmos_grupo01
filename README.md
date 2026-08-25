@@ -27,3 +27,6 @@ La actividad integra programación orientada a objetos, estructuras de control y
 - Git.
 - GitHub.
 - JOptionPane.
+
+## colaborador activo
+- Yari

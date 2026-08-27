@@ -8,7 +8,7 @@ import javax.swing.JOptionPane;
 
 /**
  *
- * @author ar1C
+ * @author Arl-UCR
  */
 public class NumMenor {
 

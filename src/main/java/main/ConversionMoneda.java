@@ -6,14 +6,12 @@ package main;
 
 import javax.swing.JOptionPane;
 
-/**
- *
- * @author Kevin
+ /* @author TI-IN
  */
 public class ConversionMoneda {
     private double tipoCambioEU, tipoCambioUSD, colones;
-
-    public ConversionMoneda (){
+    
+    public ConversionMoneda(){
         tipoCambioEU=528.90;
         tipoCambioUSD=454.40;
         colones=0.0;
